@@ -14,18 +14,16 @@ Given an array of integers and multiple queries, each query specifies a subarray
 
 ### Example Input:
 
-<p>5 1
-<p>1 -2 3 4 -1 
-<p>0 4  
+5 1\
+<1 -2 3 4 -1\
+0 4\  
 
 ## Output
 
 - `Q` lines, each line the maximum sum for the corresponding query.
 
 ### Example Output:
-<p>6 
-
----
+6 
 
 ## Solution Idea
 
@@ -33,8 +31,5 @@ Given an array of integers and multiple queries, each query specifies a subarray
 - Track potential starting points of the sum sequences.  
 - For each query, find the best starting point that maximizes the sum ending at the query’s last index.  
 - Use a **block decomposition + sparse table approach** for efficient queries.
-
----
-
 
 
