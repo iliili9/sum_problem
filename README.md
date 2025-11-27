@@ -13,16 +13,17 @@ Given an array of integers and multiple queries, each query specifies a subarray
 - Next `Q` lines: `start end` — queries (0-indexed).
 
 ### Example Input:
-5 1
-1 -2 3 4 -1 
-0 4  
+
+<p>5 1
+<p>1 -2 3 4 -1 
+<p>0 4  
 
 ## Output
 
 - `Q` lines, each line the maximum sum for the corresponding query.
 
 ### Example Output:
-6 
+<p>6 
 
 ---
 
