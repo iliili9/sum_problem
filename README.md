@@ -15,8 +15,8 @@ Given an array of integers and multiple queries, each query specifies a subarray
 ### Example Input:
 
 5 1\
-<1 -2 3 4 -1\
-0 4\  
+1 -2 3 4 -1\
+0 4  
 
 ## Output
 
